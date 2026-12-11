@@ -24,6 +24,30 @@
           "value": "若最小图和最大图同时存在，它们就在图阶和悬挂顶点数固定的同一个图类中，分别达到各个大小的连通零迫集数的下界和上界。"
         }
       },
+      "review": {
+        "boundary_cases": "There is no class member when the order is less than the pendant vertex count plus three. At every eligible order a cycle with the prescribed number of new leaves attached to a cycle vertex gives a member. The forcing subset count vanishes beyond the graph order.",
+        "correspondence": {
+          "conclusion": "In every eligible nonempty class there is a pair of graphs with the lower and upper coefficient inequalities holding for every graph in the class at every natural degree. The reverse implication records that either witness exhibits nonemptiness.",
+          "correspondence": "Relabeling by a finite ordinal preserves cycles, adjacency, induced connectivity and the forcing rule. Filtered finite subsets count the paper's coefficients, and the two natural number inequalities implement the coefficientwise order.",
+          "definitions": "A finite connected simple graph has exactly one undirected cycle when its simple cycle walks share a single edge set. A pendant vertex has degree one. The connected zero forcing polynomial counts initial sets that induce a connected subgraph and eventually color the whole graph.",
+          "hypotheses": "The order and pendant vertex count are positive integers. The two candidate graphs and every graph compared with them satisfy the same order, pendant vertex count, connectivity and unique cycle conditions.",
+          "reviewer": "site-review-EWTGu9LEWV1HhErn_dRHPBuMRNwW1crTIhJlZ8HmJZs",
+          "scope": "This review covers the separately posed extrema question in the second sentence. The first sentence asks for the polynomial of an individual graph and is represented by an existing problem and an upstream coefficient formula.",
+          "source_statement": "The second sentence of Problem Five dot Two in the first arXiv version asks for a least and a greatest unicyclic graph at fixed positive order and pendant vertex count. Both must bound every graph in the same class."
+        },
+        "dependencies": "The frozen statement uses the standard finite simple graph, walk, set and finite set definitions provided by Mathlib. The paper supplies the forcing and coefficient conventions. The individual graph formula is auxiliary context for the first question.",
+        "domains": "Positive natural numbers represent the paper's positive integer parameters. Each graph is labeled on the same finite ordinal, and coefficient degrees range over all natural numbers.",
+        "evidence": {
+          "audit_sha256": "c78053a12df05d71a58ddaa275aca19a27e4da8da44baa906f84827d602464df",
+          "owner_pull_request": 1,
+          "proposal_sha256": "815511d8e0f14c4143b05f85720c4935566cf838c1a4941be720e410b98503e5"
+        },
+        "nonvacuity": "When the class is inhabited, the target requires two actual witnesses from the class that work against all competitors. Both witnesses may coincide. A triangle with an attached leaf gives an inhabited class at order four and pendant vertex count one.",
+        "preparer": "site-publication-be616b6ddfa516800c226e935ca5fc2b8d095ed2",
+        "reviewer": "site-review-EWTGu9LEWV1HhErn_dRHPBuMRNwW1crTIhJlZ8HmJZs",
+        "source_sha256": "70954af9f49fac3d8a90a32938006e49fb06458e41b5d8fa7c0bb377517f3e9d",
+        "target_digest": "790f5cb756cd7b0118f855d6cd8196f1e67111ce582fb2968006d0ae308bf9ee"
+      },
       "source": {
         "authors": [
           "Sanjay Mukherjee",
@@ -35,7 +59,7 @@
         "revision": "be616b6ddfa516800c226e935ca5fc2b8d095ed2",
         "sha256": "70954af9f49fac3d8a90a32938006e49fb06458e41b5d8fa7c0bb377517f3e9d"
       },
-      "state": "preparing",
+      "state": "ready",
       "target_digest": "790f5cb756cd7b0118f855d6cd8196f1e67111ce582fb2968006d0ae308bf9ee"
     }
   }
