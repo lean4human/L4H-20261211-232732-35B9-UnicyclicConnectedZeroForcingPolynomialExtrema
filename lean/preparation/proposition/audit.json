@@ -1,0 +1,85 @@
+{
+  "clauses": [
+    {
+      "boundary_cases": "Order zero and pendant vertex count zero are outside the quantifier restrictions. Some positive parameter pairs still yield an empty graph class.",
+      "clause": "positive-parameters",
+      "conclusion": "The existence equivalence is asserted separately for every pair satisfying the two positivity conditions.",
+      "definitions": "The finite ordinal determined by the order supplies the vertex labels. The second parameter counts degree one vertices.",
+      "dependencies": "The natural number order supplies the positivity conditions, and the finite ordinal supplies the prescribed vertex cardinality.",
+      "hypotheses": "Both parameters must be strictly positive, as stated in the second sentence of the original problem.",
+      "nonvacuity": "Order four and pendant vertex count one are realized by a triangle with one attached leaf.",
+      "quantifiers": "Every pair of positive integers is considered, with the parameter pair fixed before any extremal graphs are chosen.",
+      "scope_and_credit": "The positivity restrictions come from Mukherjee and Ray's second sentence in Problem Five dot Two.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "A simple cycle uses at least three vertices and each of these has degree at least two. Different starts and either direction on the same cycle give the same edge set.",
+      "clause": "unicyclic-class",
+      "conclusion": "The class predicate selects all and only labelings of the graphs specified by the original extrema question.",
+      "definitions": "A connected simple graph with one undirected cycle is encoded by a simple cycle walk and equality of edge sets of all such walks. The number of pendant vertices is the number with exactly one neighbor.",
+      "dependencies": "Mathlib simple graphs, cycle walks and edge sets implement the graph type. Finite adjacency counts implement the degree condition on a labeled vertex.",
+      "hypotheses": "Class membership requires graph connectivity, an actual simple cycle and the exact prescribed number of pendant vertices.",
+      "nonvacuity": "For an eligible order, use a cycle on the difference between the order and the pendant vertex count, and attach the prescribed new leaves to one of its vertices.",
+      "quantifiers": "Each candidate uses the same finite vertex carrier. One cycle walk is chosen and the edge sets of all simple cycle walks are checked against it.",
+      "scope_and_credit": "The paper uses unicyclic graphs in Problem Five dot Two and defines a pendant vertex in Section Two, on printed page three.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "If the target is already colored the closure implication already holds. The empty initial set cannot force on a nonempty graph.",
+      "clause": "connected-zero-forcing",
+      "conclusion": "A successful force sequence lies in every closed superset by induction. Conversely, a maximal sequence terminates in a closed superset and must color all vertices if the closure predicate holds.",
+      "definitions": "A set of colored vertices is closed if it contains a neighbor whenever a colored vertex has all its other neighbors in the set. The initial set is forcing when every closed superset contains every vertex.",
+      "dependencies": "Finiteness makes a sequence of strict color extensions terminate. Induced subgraph connectivity is the Mathlib connectivity condition on the vertices of the initial set.",
+      "hypotheses": "Each applied force has an already colored origin adjacent to its target. When the target is uncolored, the condition on all other neighbors makes it the unique uncolored neighbor.",
+      "nonvacuity": "The full vertex set is an initially connected forcing set in each graph of the class, with no additional coloring steps needed.",
+      "quantifiers": "For each initial set the Lean predicate ranges over every superset closed under forcing. The count also requires induced connectivity for that same initial set.",
+      "scope_and_credit": "The forcing rule and induced connectivity requirement are stated by Mukherjee and Ray in the abstract and the introduction.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "Above the order no subset has the required cardinality, so the coefficient is zero. At degree zero the empty set cannot force on a nonempty graph.",
+      "clause": "coefficients",
+      "conclusion": "The finite count agrees with the coefficient in the size enumerator of all connected zero forcing sets. Relabeling the vertices induces a size preserving bijection.",
+      "definitions": "The coefficient is the cardinality of the finite family filtered by subset size, induced connectivity and the forcing predicate.",
+      "dependencies": "The finite set universe enumerates all subsets and the induced simple graph supplies the connectivity predicate on each subset.",
+      "hypotheses": "The vertex carrier fixes the order of the graph, and any subset counted at the current degree must satisfy both connectivity and forcing.",
+      "nonvacuity": "At the degree equal to the order, the whole vertex set is the sole counted set for every graph in the class.",
+      "quantifiers": "For every natural degree the count ranges over each finite subset of the whole labeled vertex carrier exactly once.",
+      "scope_and_credit": "The coefficient definition is in Sections One and Two of Mukherjee and Ray's paper. No formula for individual graph coefficients is assumed.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "The witnesses may coincide and ties are permitted. Degree zero and all degrees above the graph order are included.",
+      "clause": "simultaneous-bounds",
+      "conclusion": "The coefficient of the least graph is at most the competitor coefficient and the competitor coefficient is at most that of the greatest graph at the same degree.",
+      "definitions": "The order compares the connected zero forcing polynomial at every coefficient. A least or greatest graph bounds the entire fixed class.",
+      "dependencies": "The two inequalities use the same coefficient predicate and the same class membership predicate throughout the Lean target.",
+      "hypotheses": "The two witnesses and all competitor graphs are unicyclic with exactly the common number of vertices and pendant vertices.",
+      "nonvacuity": "An inhabited class supplies competitors to compare. The existential clause also supplies the witnesses themselves as members of that same class.",
+      "quantifiers": "The lower and upper graphs are chosen before the universal quantifiers over competitor graphs and natural degrees, and the same choices work throughout.",
+      "scope_and_credit": "The two sided relation is the second question of Problem Five dot Two. Section Four gives the paper's coefficientwise comparison convention.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "In an empty class both existence statements are false. In a class with a single graph that graph can serve as both witnesses.",
+      "clause": "nonempty-class",
+      "conclusion": "The equivalence asks whether a nonempty class always has the pair while retaining the failed existence of a pair when the class is empty.",
+      "definitions": "Nonemptiness is the existence of an actual graph satisfying the same graph class predicate as both extremal candidates.",
+      "dependencies": "The right side uses the identical class predicate and labeled carrier as the left side, so no graph realizability result is required in the target.",
+      "hypotheses": "For the substantive direction, one member of the fixed class is assumed to exist. The reverse direction uses the membership of an extremal witness.",
+      "nonvacuity": "For any inhabited class the reverse implication is immediate, so the equivalence requires the substantive pair existence implication for every such class.",
+      "quantifiers": "For each positive parameter pair the equivalence compares existence of two simultaneous bounds with existence of one member of the specified class.",
+      "scope_and_credit": "The original positive parameter question is interpreted on realizable classes. The frozen manuscript states the empty class convention explicitly.",
+      "verdict": "matches"
+    }
+  ],
+  "disposition": "supported",
+  "omitted_source_clauses": [],
+  "proposal_digest": "815511d8e0f14c4143b05f85720c4935566cf838c1a4941be720e410b98503e5",
+  "repository": "lean4human/L4H-20261211-232732-35B9-UnicyclicConnectedZeroForcingPolynomialExtrema",
+  "reviewer_operation": "site-review-EWTGu9LEWV1HhErn_dRHPBuMRNwW1crTIhJlZ8HmJZs",
+  "schema": "mathesis.paper-target-audit.v1",
+  "source_completeness_argument": "The review follows the two sentences of Problem Five dot Two in the first arXiv version. The second sentence independently fixes positive graph order and pendant vertex count and asks for two members of that same unicyclic class bounding every member. The frozen text expands the graph order into the two coefficient inequalities of the paper's coefficientwise convention. It explicitly handles empty classes and asks the substantive existence question when the class is inhabited. The audited definitions cover degree one, the unique undirected cycle, induced connectivity, the full forcing process and the count for every size. The first sentence's individual graph computation has its own problem and fixed theorem.",
+  "source_digest": "70954af9f49fac3d8a90a32938006e49fb06458e41b5d8fa7c0bb377517f3e9d",
+  "target_id": "proposition"
+}
