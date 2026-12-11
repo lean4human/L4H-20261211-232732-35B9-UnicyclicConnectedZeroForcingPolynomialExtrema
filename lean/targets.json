@@ -9,5 +9,34 @@
   "harness_revision": "d1b183641e0034958572fd9d11ea0f424bd7d938",
   "repository": "lean4human/L4H-20261211-232732-35B9-UnicyclicConnectedZeroForcingPolynomialExtrema",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "reading": {
+        "en": {
+          "statement": "Fix positive integers $n$ and $p$. Let $\\mathcal U_{n,p}$ be the class of finite connected simple undirected graphs with exactly one cycle, $n$ vertices, and $p$ pendant vertices. Do there exist $U_{\\min},U_{\\max}\\in\\mathcal U_{n,p}$ such that\n$$\nZ_C(U_{\\min},k)\\le Z_C(U,k)\\le Z_C(U_{\\max},k)\n\\qquad\\text{for every }U\\in\\mathcal U_{n,p}\\text{ and every integer }k\\ge 0?\n$$\n\nAn empty class has no such pair. Is nonemptiness sufficient for the pair to exist for every positive choice of $n$ and $p$?",
+          "title": "Coefficientwise least and greatest unicyclic graphs for connected zero forcing",
+          "value": "A least graph and a greatest graph would attain the lower and upper bounds on the numbers of connected forcing sets of every size within the same class of fixed order and fixed pendant vertex count."
+        },
+        "zh": {
+          "statement": "固定正整数 $n$ 和 $p$。设 $\\mathcal U_{n,p}$ 为恰有一个圈、$n$ 个顶点和 $p$ 个悬挂顶点的有限连通无向简单图类。是否存在 $U_{\\min},U_{\\max}\\in\\mathcal U_{n,p}$，使得对每个 $U\\in\\mathcal U_{n,p}$ 和每个非负整数 $k$ 都有\n$$\nZ_C(U_{\\min},k)\\le Z_C(U,k)\\le Z_C(U_{\\max},k)?\n$$\n\n空类没有这样的图对。对每组正整数 $n$ 和 $p$，类非空是否就足以保证存在这样的图对？",
+          "title": "连通零迫多项式逐系数序下的最小和最大单圈图",
+          "value": "若最小图和最大图同时存在，它们就在图阶和悬挂顶点数固定的同一个图类中，分别达到各个大小的连通零迫集数的下界和上界。"
+        }
+      },
+      "source": {
+        "authors": [
+          "Sanjay Mukherjee",
+          "Papi Ray"
+        ],
+        "locator": "Section Five, Problem Five dot Two, second sentence, printed and PDF page twenty-one. 第五节问题五点二的第二句，印刷页码和 PDF 页码均为第二十一页。",
+        "path": "README.md",
+        "prior_credit": "Sanjay Mukherjee and Papi Ray introduced the connected zero forcing polynomial in this paper and posed the simultaneous least and greatest graph question. Sanjay Mukherjee 和 Papi Ray 在该论文中引入连通零迫多项式，并提出最小图和最大图能否同时存在的问题。",
+        "revision": "be616b6ddfa516800c226e935ca5fc2b8d095ed2",
+        "sha256": "70954af9f49fac3d8a90a32938006e49fb06458e41b5d8fa7c0bb377517f3e9d"
+      },
+      "state": "preparing",
+      "target_digest": "790f5cb756cd7b0118f855d6cd8196f1e67111ce582fb2968006d0ae308bf9ee"
+    }
+  }
 }
